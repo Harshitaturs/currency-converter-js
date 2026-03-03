@@ -38,5 +38,3 @@ This project fetches real-time exchange rates using a public currency API.
 - Error handling using `try-catch`
 - Improving UI with transitions & animations
 
-
-## 📂 Project Structure
